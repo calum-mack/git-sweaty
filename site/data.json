@@ -23435,6 +23435,24 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21136879746",
       "year": 2026
+    },
+    {
+      "date": "2026-11-27",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21148807204",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-27",
+      "hour": 18,
+      "name": "Zwift - Loopin Lava in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21149116051",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -45536,6 +45554,15 @@
           "distance": 4822.0,
           "elevation_gain": 24.0,
           "moving_time": 1921.0
+        },
+        "2026-11-27": {
+          "activity_ids": [
+            "21148807204"
+          ],
+          "count": 1,
+          "distance": 2900.0,
+          "elevation_gain": 17.0,
+          "moving_time": 1268.0
         }
       },
       "StairStepper": {
@@ -45668,6 +45695,15 @@
           "distance": 40304.1,
           "elevation_gain": 495.0,
           "moving_time": 4532.0
+        },
+        "2026-11-27": {
+          "activity_ids": [
+            "21149116051"
+          ],
+          "count": 1,
+          "distance": 21369.4,
+          "elevation_gain": 243.0,
+          "moving_time": 2787.0
         }
       },
       "Walk": {
@@ -46531,7 +46567,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:04:51.164063+00:00",
+  "generated_at": "2026-11-28T21:57:28.469321+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",

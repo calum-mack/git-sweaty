@@ -33850,5 +33850,31 @@
     "start_date_local": "2026-11-26T13:09:44Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-27",
+    "distance": 2900.0,
+    "elevation_gain": 17.0,
+    "id": "21148807204",
+    "moving_time": 1268.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-27T18:08:12Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-27",
+    "distance": 21369.4,
+    "elevation_gain": 243.0,
+    "id": "21149116051",
+    "moving_time": 2787.0,
+    "name": "Zwift - Loopin Lava in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-27T18:44:58Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
