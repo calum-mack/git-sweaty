@@ -23453,6 +23453,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21149116051",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 11,
+      "name": "Gravel Cycling",
+      "subtype": "GravelRide",
+      "type": "GravelRide",
+      "url": "https://www.strava.com/activities/21158937657",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 10,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21169271410",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 11,
+      "name": "Zwift",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21169844630",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -43821,6 +43848,17 @@
       }
     },
     "2026": {
+      "GravelRide": {
+        "2026-11-28": {
+          "activity_ids": [
+            "21158937657"
+          ],
+          "count": 1,
+          "distance": 75987.4,
+          "elevation_gain": 1074.0,
+          "moving_time": 12328.0
+        }
+      },
       "Hike": {
         "2026-05-30": {
           "activity_ids": [
@@ -45563,6 +45601,15 @@
           "distance": 2900.0,
           "elevation_gain": 17.0,
           "moving_time": 1268.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21169271410"
+          ],
+          "count": 1,
+          "distance": 2882.0,
+          "elevation_gain": 19.0,
+          "moving_time": 1226.0
         }
       },
       "StairStepper": {
@@ -45704,6 +45751,15 @@
           "distance": 21369.4,
           "elevation_gain": 243.0,
           "moving_time": 2787.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21169844630"
+          ],
+          "count": 1,
+          "distance": 13994.6,
+          "elevation_gain": 165.0,
+          "moving_time": 1845.0
         }
       },
       "Walk": {
@@ -46567,7 +46623,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T21:57:28.469321+00:00",
+  "generated_at": "2026-11-29T21:58:49.966886+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",

@@ -33876,5 +33876,44 @@
     "start_date_local": "2026-11-27T18:44:58Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 75987.4,
+    "elevation_gain": 1074.0,
+    "id": "21158937657",
+    "moving_time": 12328.0,
+    "name": "Gravel Cycling",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-11-28T11:13:14Z",
+    "type": "GravelRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 2882.0,
+    "elevation_gain": 19.0,
+    "id": "21169271410",
+    "moving_time": 1226.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T10:38:10Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 13994.6,
+    "elevation_gain": 165.0,
+    "id": "21169844630",
+    "moving_time": 1845.0,
+    "name": "Zwift",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T11:36:28Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
