@@ -33915,5 +33915,18 @@
     "start_date_local": "2026-11-29T11:36:28Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 32728.2,
+    "elevation_gain": 209.0,
+    "id": "21184000553",
+    "moving_time": 3646.0,
+    "name": "Zwift - New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-30T18:18:38Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
