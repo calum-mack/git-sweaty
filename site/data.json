@@ -23489,6 +23489,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21184000553",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 15,
+      "name": "Zwift - W04 Tue",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21195893189",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 18,
+      "name": "Evening Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21197218782",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -45778,6 +45796,15 @@
           "distance": 32728.2,
           "elevation_gain": 209.0,
           "moving_time": 3646.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21195893189"
+          ],
+          "count": 1,
+          "distance": 35584.5,
+          "elevation_gain": 304.0,
+          "moving_time": 4247.0
         }
       },
       "Walk": {
@@ -46637,11 +46664,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3825.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21197218782"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2932.0
         }
       }
     }
   },
-  "generated_at": "2026-12-01T05:19:22.234350+00:00",
+  "generated_at": "2026-12-02T12:47:03.887947+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
