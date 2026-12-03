@@ -33954,5 +33954,31 @@
     "start_date_local": "2026-12-01T18:01:38Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 3933.0,
+    "elevation_gain": 22.0,
+    "id": "21208921903",
+    "moving_time": 1553.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T17:16:43Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 39225.4,
+    "elevation_gain": 260.0,
+    "id": "21209881104",
+    "moving_time": 4751.0,
+    "name": "Zwift - Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T19:06:45Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
