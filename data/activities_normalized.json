@@ -33980,5 +33980,31 @@
     "start_date_local": "2026-12-02T19:06:45Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 36755.4,
+    "elevation_gain": 324.0,
+    "id": "21219427862",
+    "moving_time": 4146.0,
+    "name": "Zwift - W04 Thu",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-03T13:49:10Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 1250.0,
+    "elevation_gain": 0.0,
+    "id": "21219439807",
+    "moving_time": 1429.0,
+    "name": "Lunch Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-03T11:06:03Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]

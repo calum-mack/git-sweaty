@@ -23525,6 +23525,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21209881104",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 13,
+      "name": "Zwift - W04 Thu",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21219427862",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 11,
+      "name": "Lunch Swim",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21219439807",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -45686,6 +45704,17 @@
           "moving_time": 3825.0
         }
       },
+      "Swim": {
+        "2026-12-03": {
+          "activity_ids": [
+            "21219439807"
+          ],
+          "count": 1,
+          "distance": 1250.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1429.0
+        }
+      },
       "TrailRun": {
         "2026-09-18": {
           "activity_ids": [
@@ -45841,6 +45870,15 @@
           "distance": 39225.4,
           "elevation_gain": 260.0,
           "moving_time": 4751.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21219427862"
+          ],
+          "count": 1,
+          "distance": 36755.4,
+          "elevation_gain": 324.0,
+          "moving_time": 4146.0
         }
       },
       "Walk": {
@@ -46713,7 +46751,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T16:58:03.892189+00:00",
+  "generated_at": "2026-12-04T22:15:30.093027+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
