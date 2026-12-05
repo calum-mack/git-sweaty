@@ -23543,6 +23543,24 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21219439807",
       "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21232461570",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 10,
+      "name": "Gravel Cycling",
+      "subtype": "GravelRide",
+      "type": "GravelRide",
+      "url": "https://www.strava.com/activities/21242684541",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -43920,6 +43938,15 @@
           "distance": 75987.4,
           "elevation_gain": 1074.0,
           "moving_time": 12328.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21242684541"
+          ],
+          "count": 1,
+          "distance": 71963.7,
+          "elevation_gain": 989.0,
+          "moving_time": 13087.0
         }
       },
       "Hike": {
@@ -45682,6 +45709,15 @@
           "distance": 3933.0,
           "elevation_gain": 22.0,
           "moving_time": 1553.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21232461570"
+          ],
+          "count": 1,
+          "distance": 3922.0,
+          "elevation_gain": 21.0,
+          "moving_time": 1570.0
         }
       },
       "StairStepper": {
@@ -46751,7 +46787,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T22:15:30.093027+00:00",
+  "generated_at": "2026-12-05T22:05:23.334337+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",

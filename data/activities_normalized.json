@@ -34006,5 +34006,31 @@
     "start_date_local": "2026-12-03T11:06:03Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 3922.0,
+    "elevation_gain": 21.0,
+    "id": "21232461570",
+    "moving_time": 1570.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T18:49:00Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 71963.7,
+    "elevation_gain": 989.0,
+    "id": "21242684541",
+    "moving_time": 13087.0,
+    "name": "Gravel Cycling",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-05T10:06:30Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]
