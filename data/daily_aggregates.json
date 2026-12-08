@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:05:23.292160+00:00",
+  "generated_at": "2026-12-08T03:53:42.815600+00:00",
   "years": {
     "2019": {
       "Hike": {
@@ -22155,6 +22155,15 @@
           "distance": 3922.0,
           "elevation_gain": 21.0,
           "moving_time": 1570.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21254947649"
+          ],
+          "count": 1,
+          "distance": 4912.9,
+          "elevation_gain": 27.0,
+          "moving_time": 1874.0
         }
       },
       "StairStepper": {
@@ -22186,6 +22195,15 @@
           "distance": 1250.0,
           "elevation_gain": 0.0,
           "moving_time": 1429.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21267177703"
+          ],
+          "count": 1,
+          "distance": 1200.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1452.0
         }
       },
       "TrailRun": {
@@ -23220,6 +23238,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2932.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21254725875"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4057.0
         }
       }
     }
