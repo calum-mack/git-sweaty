@@ -34071,5 +34071,31 @@
     "start_date_local": "2026-12-07T13:19:36Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 21225.9,
+    "elevation_gain": 211.0,
+    "id": "21268558085",
+    "moving_time": 2771.0,
+    "name": "Zwift - Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T20:26:02Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 30222.4,
+    "elevation_gain": 103.0,
+    "id": "21279078490",
+    "moving_time": 3347.0,
+    "name": "Zwift - W05 Tue",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T14:29:49Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
