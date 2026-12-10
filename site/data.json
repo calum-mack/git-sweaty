@@ -23606,6 +23606,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21279078490",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 18,
+      "name": "Evening Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21280865778",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 15,
+      "name": "Zwift - Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21291481488",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 17,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21292241302",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -45772,6 +45799,15 @@
           "distance": 4912.9,
           "elevation_gain": 27.0,
           "moving_time": 1874.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21292241302"
+          ],
+          "count": 1,
+          "distance": 4422.4,
+          "elevation_gain": 31.0,
+          "moving_time": 1772.0
         }
       },
       "StairStepper": {
@@ -45996,6 +46032,15 @@
           "distance": 30222.4,
           "elevation_gain": 103.0,
           "moving_time": 3347.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21291481488"
+          ],
+          "count": 1,
+          "distance": 28624.0,
+          "elevation_gain": 18.0,
+          "moving_time": 3072.0
         }
       },
       "Walk": {
@@ -46873,11 +46918,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 4057.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21280865778"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3257.0
         }
       }
     }
   },
-  "generated_at": "2026-12-09T01:04:00.539120+00:00",
+  "generated_at": "2026-12-10T05:22:20.615188+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
