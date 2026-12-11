@@ -23633,6 +23633,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21292241302",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 9,
+      "name": "Morning Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21300209207",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 12,
+      "name": "Lunch Swim",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21301700540",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -44309,6 +44327,15 @@
           "distance": 36723.2,
           "elevation_gain": 384.0,
           "moving_time": 5721.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21300209207"
+          ],
+          "count": 1,
+          "distance": 15000.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1800.0
         }
       },
       "Run": {
@@ -45848,6 +45875,15 @@
           "distance": 1200.0,
           "elevation_gain": 0.0,
           "moving_time": 1452.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21301700540"
+          ],
+          "count": 1,
+          "distance": 1300.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1453.0
         }
       },
       "TrailRun": {
@@ -46931,7 +46967,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:22:20.615188+00:00",
+  "generated_at": "2026-12-11T07:23:23.143387+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
