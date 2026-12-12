@@ -34162,5 +34162,18 @@
     "start_date_local": "2026-12-10T12:17:36Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 4732.0,
+    "elevation_gain": 24.0,
+    "id": "21313819784",
+    "moving_time": 1794.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-11T16:35:32Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
