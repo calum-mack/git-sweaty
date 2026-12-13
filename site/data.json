@@ -23660,6 +23660,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21313819784",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 10,
+      "name": "Zwift - Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21323507055",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 13,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21325035660",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46095,6 +46113,15 @@
           "distance": 28624.0,
           "elevation_gain": 18.0,
           "moving_time": 3072.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21323507055"
+          ],
+          "count": 1,
+          "distance": 63472.7,
+          "elevation_gain": 381.0,
+          "moving_time": 7253.0
         }
       },
       "Walk": {
@@ -46981,11 +47008,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3257.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21325035660"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3907.0
         }
       }
     }
   },
-  "generated_at": "2026-12-12T07:19:41.315238+00:00",
+  "generated_at": "2026-12-13T05:46:21.419195+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
