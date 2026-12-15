@@ -34214,5 +34214,31 @@
     "start_date_local": "2026-12-13T13:18:05Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 1300.0,
+    "elevation_gain": 0.0,
+    "id": "21346445166",
+    "moving_time": 1539.0,
+    "name": "Lunch Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-14T11:15:27Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 27433.3,
+    "elevation_gain": 243.0,
+    "id": "21346965620",
+    "moving_time": 3439.0,
+    "name": "Zwift - Sacr\u00e9 Trois! in Paris",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-14T13:35:55Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

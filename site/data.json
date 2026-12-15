@@ -23687,6 +23687,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21336301120",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 11,
+      "name": "Lunch Swim",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21346445166",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 13,
+      "name": "Zwift - Sacr\u00e9 Trois! in Paris",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21346965620",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -45938,6 +45956,15 @@
           "distance": 1300.0,
           "elevation_gain": 0.0,
           "moving_time": 1453.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21346445166"
+          ],
+          "count": 1,
+          "distance": 1300.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1539.0
         }
       },
       "TrailRun": {
@@ -46140,6 +46167,15 @@
           "distance": 63472.7,
           "elevation_gain": 381.0,
           "moving_time": 7253.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21346965620"
+          ],
+          "count": 1,
+          "distance": 27433.3,
+          "elevation_gain": 243.0,
+          "moving_time": 3439.0
         }
       },
       "Walk": {
@@ -47039,7 +47075,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T05:22:38.448020+00:00",
+  "generated_at": "2026-12-15T11:46:12.031232+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
