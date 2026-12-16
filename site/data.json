@@ -23723,6 +23723,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21361983882",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 13,
+      "name": "Zwift - Coast Crusher in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21370936018",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46203,6 +46212,15 @@
           "distance": 39123.5,
           "elevation_gain": 466.0,
           "moving_time": 4748.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21370936018"
+          ],
+          "count": 1,
+          "distance": 48026.6,
+          "elevation_gain": 246.0,
+          "moving_time": 5430.0
         }
       },
       "Walk": {
@@ -47111,7 +47129,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T07:14:23.050678+00:00",
+  "generated_at": "2026-12-16T22:26:50.391110+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
