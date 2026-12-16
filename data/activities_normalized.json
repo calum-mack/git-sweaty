@@ -34240,5 +34240,31 @@
     "start_date_local": "2026-12-14T13:35:55Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 39123.5,
+    "elevation_gain": 466.0,
+    "id": "21361363036",
+    "moving_time": 4748.0,
+    "name": "Zwift - W06 Tue",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T17:29:36Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21361983882",
+    "moving_time": 3636.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T19:16:31Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
