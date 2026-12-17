@@ -23732,6 +23732,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21370936018",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 16,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21372095262",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -45934,6 +45943,15 @@
           "distance": 5386.5,
           "elevation_gain": 60.0,
           "moving_time": 2074.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21372095262"
+          ],
+          "count": 1,
+          "distance": 4180.7,
+          "elevation_gain": 50.0,
+          "moving_time": 1503.0
         }
       },
       "StairStepper": {
@@ -47129,7 +47147,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:26:50.391110+00:00",
+  "generated_at": "2026-12-17T19:28:34.794533+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
