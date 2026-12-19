@@ -23759,6 +23759,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21383434867",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 13,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21391617744",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 14,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21392510560",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -45970,6 +45988,15 @@
           "distance": 4180.7,
           "elevation_gain": 50.0,
           "moving_time": 1503.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21391617744"
+          ],
+          "count": 1,
+          "distance": 4179.4,
+          "elevation_gain": 54.0,
+          "moving_time": 1480.0
         }
       },
       "StairStepper": {
@@ -47179,11 +47206,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3636.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21392510560"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3341.0
         }
       }
     }
   },
-  "generated_at": "2026-12-18T19:22:35.713723+00:00",
+  "generated_at": "2026-12-19T18:58:45.775758+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
