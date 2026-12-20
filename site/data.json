@@ -23777,6 +23777,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21392510560",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 11,
+      "name": "Zwift - Four Foalsmen in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21403206133",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46302,6 +46311,15 @@
           "distance": 42303.0,
           "elevation_gain": 589.0,
           "moving_time": 5641.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21403206133"
+          ],
+          "count": 1,
+          "distance": 92239.9,
+          "elevation_gain": 808.0,
+          "moving_time": 10841.0
         }
       },
       "Walk": {
@@ -47219,7 +47237,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T18:58:45.775758+00:00",
+  "generated_at": "2026-12-20T18:58:42.348863+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",

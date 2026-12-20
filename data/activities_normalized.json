@@ -34344,5 +34344,18 @@
     "start_date_local": "2026-12-18T14:15:49Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 92239.9,
+    "elevation_gain": 808.0,
+    "id": "21403206133",
+    "moving_time": 10841.0,
+    "name": "Zwift - Four Foalsmen in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T11:18:55Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
