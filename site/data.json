@@ -23786,6 +23786,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21403206133",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 17,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21415695538",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 11,
+      "name": "Lunch Swim",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21423524771",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46006,6 +46024,15 @@
           "distance": 4179.4,
           "elevation_gain": 54.0,
           "moving_time": 1480.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21415695538"
+          ],
+          "count": 1,
+          "distance": 5002.0,
+          "elevation_gain": 61.0,
+          "moving_time": 1802.0
         }
       },
       "StairStepper": {
@@ -46073,6 +46100,15 @@
           "distance": 1250.0,
           "elevation_gain": 0.0,
           "moving_time": 1418.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21423524771"
+          ],
+          "count": 1,
+          "distance": 1400.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1664.0
         }
       },
       "TrailRun": {
@@ -47237,7 +47273,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T18:58:42.348863+00:00",
+  "generated_at": "2026-12-21T22:18:26.927803+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
