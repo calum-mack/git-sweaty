@@ -23831,6 +23831,24 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21438939094",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 16,
+      "name": "Zwift - Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21449183813",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 15,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21449571030",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46069,6 +46087,15 @@
           "distance": 5002.0,
           "elevation_gain": 61.0,
           "moving_time": 1802.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21449571030"
+          ],
+          "count": 1,
+          "distance": 5016.0,
+          "elevation_gain": 64.0,
+          "moving_time": 1719.0
         }
       },
       "StairStepper": {
@@ -46401,6 +46428,15 @@
           "distance": 28382.6,
           "elevation_gain": 782.0,
           "moving_time": 4712.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21449183813"
+          ],
+          "count": 1,
+          "distance": 32320.5,
+          "elevation_gain": 161.0,
+          "moving_time": 3618.0
         }
       },
       "Walk": {
@@ -47327,7 +47363,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:19:55.309130+00:00",
+  "generated_at": "2026-12-24T20:23:04.168871+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",

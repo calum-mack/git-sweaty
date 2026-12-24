@@ -34422,5 +34422,31 @@
     "start_date_local": "2026-12-22T15:43:35Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 32320.5,
+    "elevation_gain": 161.0,
+    "id": "21449183813",
+    "moving_time": 3618.0,
+    "name": "Zwift - Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-23T16:20:06Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 5016.0,
+    "elevation_gain": 64.0,
+    "id": "21449571030",
+    "moving_time": 1719.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-23T15:03:52Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
