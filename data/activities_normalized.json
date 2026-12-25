@@ -34448,5 +34448,18 @@
     "start_date_local": "2026-12-23T15:03:52Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 49774.9,
+    "elevation_gain": 257.0,
+    "id": "21459432682",
+    "moving_time": 5494.0,
+    "name": "Zwift - W07 Thu",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T15:24:17Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
