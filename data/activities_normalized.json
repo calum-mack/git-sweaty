@@ -34474,5 +34474,18 @@
     "start_date_local": "2026-12-25T16:00:17Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 106234.0,
+    "elevation_gain": 925.0,
+    "id": "21480176594",
+    "moving_time": 12674.0,
+    "name": "Zwift - Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-26T15:26:02Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
