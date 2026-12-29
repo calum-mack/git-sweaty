@@ -34487,5 +34487,57 @@
     "start_date_local": "2026-12-26T15:26:02Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 7068.0,
+    "elevation_gain": 103.0,
+    "id": "21491490364",
+    "moving_time": 2448.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-27T16:23:29Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21492000551",
+    "moving_time": 2008.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-27T18:05:22Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 49309.5,
+    "elevation_gain": 445.0,
+    "id": "21502609553",
+    "moving_time": 6912.0,
+    "name": "Afternoon Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T13:28:54Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 1300.0,
+    "elevation_gain": 0.0,
+    "id": "21502655404",
+    "moving_time": 1510.0,
+    "name": "Morning Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-28T10:40:22Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]

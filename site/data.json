@@ -23876,6 +23876,42 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21480176594",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 16,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21491490364",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 18,
+      "name": "Evening Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21492000551",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 13,
+      "name": "Afternoon Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21502609553",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 10,
+      "name": "Morning Swim",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21502655404",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -44570,6 +44606,15 @@
           "distance": 41194.4,
           "elevation_gain": 341.0,
           "moving_time": 5649.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21502609553"
+          ],
+          "count": 1,
+          "distance": 49309.5,
+          "elevation_gain": 445.0,
+          "moving_time": 6912.0
         }
       },
       "Run": {
@@ -46132,6 +46177,15 @@
           "distance": 5399.0,
           "elevation_gain": 69.0,
           "moving_time": 1824.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21491490364"
+          ],
+          "count": 1,
+          "distance": 7068.0,
+          "elevation_gain": 103.0,
+          "moving_time": 2448.0
         }
       },
       "StairStepper": {
@@ -46208,6 +46262,15 @@
           "distance": 1400.0,
           "elevation_gain": 0.0,
           "moving_time": 1664.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21502655404"
+          ],
+          "count": 1,
+          "distance": 1300.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1510.0
         }
       },
       "TrailRun": {
@@ -47413,11 +47476,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2984.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21492000551"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2008.0
         }
       }
     }
   },
-  "generated_at": "2026-12-27T19:18:30.026658+00:00",
+  "generated_at": "2026-12-29T00:00:27.378392+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/43325823",
   "repo": "calum-mack/git-sweaty",
