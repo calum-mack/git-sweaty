@@ -34591,5 +34591,31 @@
     "start_date_local": "2026-12-31T11:04:31Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 46332.4,
+    "elevation_gain": 521.0,
+    "id": "21540731802",
+    "moving_time": 5595.0,
+    "name": "Zwift - W08 Thu",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-31T17:06:15Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 6952.0,
+    "elevation_gain": 13.0,
+    "id": "21548604857",
+    "moving_time": 2075.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-01T12:06:13Z",
+    "type": "Run",
+    "year": 2027
   }
 ]

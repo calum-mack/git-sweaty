@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:08:24.609390+00:00",
+  "generated_at": "2027-01-01T21:31:12.503396+00:00",
   "years": {
     "2019": {
       "Hike": {
@@ -22667,6 +22667,15 @@
           "distance": 54689.4,
           "elevation_gain": 359.0,
           "moving_time": 6190.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21540731802"
+          ],
+          "count": 1,
+          "distance": 46332.4,
+          "elevation_gain": 521.0,
+          "moving_time": 5595.0
         }
       },
       "Walk": {
@@ -23607,6 +23616,19 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 4258.0
+        }
+      }
+    },
+    "2027": {
+      "Run": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21548604857"
+          ],
+          "count": 1,
+          "distance": 6952.0,
+          "elevation_gain": 13.0,
+          "moving_time": 2075.0
         }
       }
     }
